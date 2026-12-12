@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy policy for Time In PC for Windows, an activity history app from DATAL3x.">
+    <title>Time In PC privacy policy | DATAL3x</title>
+    <link rel="icon" type="image/png" href="../../datal3x-icon.png">
+    <style>
+        @font-face {
+            font-family: "Noto Sans";
+            font-style: normal;
+            font-weight: 100 900;
+            font-display: swap;
+            src: url("../../assets/fonts/noto-sans-latin.woff2") format("woff2");
+        }
+        :root { --ink: #111111; --muted: #484848; --line: #dfdfdf; --focus: #4338ca; }
+        body { margin: 0; font-family: "Noto Sans", system-ui, sans-serif; color: var(--ink); background: #ffffff; line-height: 1.6; }
+        main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+        h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+        h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+        p, li { color: var(--muted); }
+        .meta { font-size: 0.9rem; }
+        a { color: var(--focus); }
+        a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+        code { font-family: Consolas, ui-monospace, monospace; font-size: 0.9em; overflow-wrap: anywhere; }
+        footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Time In PC privacy policy</h1>
+        <p class="meta">Applies to Time In PC for Windows from the Microsoft Store. Last updated: 11 December 2026.</p>
+
+        <h2>Summary</h2>
+        <p>Time In PC records how you use this PC, so it can show you where your time goes. That record stays on your PC. Time In PC sends nothing over the internet, and DATAL3x never receives, shares or sells it. It has no account, no ads and no analytics.</p>
+
+        <h2>What Time In PC records on your PC</h2>
+        <p>While it runs, Time In PC checks the window in front every 2 seconds and saves:</p>
+        <ul>
+            <li>The app in front: its name, its program file name and path, its process ID and its window class.</li>
+            <li>The full title of the window or browser tab in front. You can turn this off in Settings with "Record window and tab titles". After that, titles are saved empty; titles saved earlier stay.</li>
+            <li>When each window was in front and for how long, in local time and UTC, with the time zone.</li>
+            <li>Whether you were active, idle (no mouse or keyboard input for longer than the idle cutoff), locked, asleep or paused.</li>
+            <li>The minutes in which you used the mouse or keyboard. Time In PC reads only the time of your last input from Windows. It does not record which keys you press or what you type.</li>
+            <li>The name of this computer.</li>
+            <li>Your settings and the category rules you use for exports.</li>
+        </ul>
+        <p>While tracking is paused, Time In PC saves only that it was paused, with no app or title. It does not record your screen, the contents of your files, your microphone, your camera or your location.</p>
+        <p>If an earlier Time In PC 1.x left its history on this PC, the app copies those active minutes once into its own database. It reads the old file and does not change it.</p>
+
+        <h2>Where it is stored</h2>
+        <p>Everything is kept in the app's own folder in your Windows user profile, <code>%LOCALAPPDATA%\Packages\datal3x.TimeInPC_majs4wyhyb2qw\LocalState</code>:</p>
+        <ul>
+            <li><code>timeinpc.sqlite</code>, the history database.</li>
+            <li><code>backups</code>, a copy of the database made each day. The last 7 are kept.</li>
+            <li><code>exports</code>, the CSV and JSON files made when you choose "Export all history".</li>
+        </ul>
+        <p>Settings &gt; More options &gt; Data folder opens this folder.</p>
+
+        <h2>Network use</h2>
+        <p>Time In PC makes no network connections. Microsoft delivers its updates through the Store.</p>
+        <p>The DATAL3x link in the app opens <a href="https://datal3x.github.io">datal3x.github.io</a> in your web browser. That website uses Microsoft Clarity to measure visits and how people use the page. This privacy page doesn't use Clarity.</p>
+
+        <h2>Starting with Windows</h2>
+        <p>Time In PC starts with Windows only if you turn on "Start with Windows, in the tray" in its Settings. It then starts hidden in the notification area (tray) and records from the time you sign in. To turn it off, clear the same setting, or turn off Time In PC in Windows Settings &gt; Apps &gt; Startup.</p>
+
+        <h2>Microsoft</h2>
+        <p>Microsoft may collect data when you download, install or use apps from the Microsoft Store, for example install counts and crash reports. The <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> covers that data, not this policy.</p>
+
+        <h2>Your control</h2>
+        <ul>
+            <li>Pause tracking for 15 minutes, 1 hour, until tomorrow or until you resume, from the tray menu or from Settings.</li>
+            <li>Stop recording titles with "Record window and tab titles" in Settings.</li>
+            <li>To delete your history, uninstall Time In PC. Windows then deletes the app's folder, with the database, the backups and the exports. Copy any exports you want to keep to another folder first.</li>
+            <li>To delete your history and keep the app, choose Quit in the tray menu, then delete the files in the app's folder. The app has no button that deletes history.</li>
+        </ul>
+
+        <h2>Children</h2>
+        <p>Time In PC does not collect information from anyone, including children. What it records stays on the PC where it runs.</p>
+
+        <h2>Changes</h2>
+        <p>If a future version changes what Time In PC records or sends, this page will be updated before that version is released, and the date above will change.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about this policy: open an issue at <a href="https://github.com/datal3x/datal3x.github.io/issues">github.com/datal3x/datal3x.github.io/issues</a>.</p>
+
+        <footer>
+            <p><a href="../../">DATAL3x</a> &middot; &copy; 2026 DATAL3x</p>
+        </footer>
+    </main>
+</body>
+</html>
