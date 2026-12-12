@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy policy for Dictator for Windows, a private voice typing app from DATAL3x.">
+    <title>Dictator privacy policy | DATAL3x</title>
+    <link rel="icon" type="image/png" href="../../datal3x-icon.png">
+    <style>
+        @font-face {
+            font-family: "Noto Sans";
+            font-style: normal;
+            font-weight: 100 900;
+            font-display: swap;
+            src: url("../../assets/fonts/noto-sans-latin.woff2") format("woff2");
+        }
+        :root { --ink: #111111; --muted: #484848; --line: #dfdfdf; --focus: #4338ca; }
+        body { margin: 0; font-family: "Noto Sans", system-ui, sans-serif; color: var(--ink); background: #ffffff; line-height: 1.6; }
+        main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+        h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+        h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+        p, li { color: var(--muted); }
+        .meta { font-size: 0.9rem; }
+        a { color: var(--focus); }
+        a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+        code { font-family: Consolas, ui-monospace, monospace; font-size: 0.9em; overflow-wrap: anywhere; }
+        footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Dictator privacy policy</h1>
+        <p class="meta">Applies to Dictator for Windows from the Microsoft Store and from the DATAL3x GitHub releases. Last updated: 12 December 2026.</p>
+
+        <h2>Summary</h2>
+        <p>Dictator turns your speech into text on your PC. Your voice and the text never leave the PC: Dictator sends nothing over the internet, and DATAL3x never receives, shares or sells anything. It has no account, no ads and no analytics.</p>
+
+        <h2>Microphone</h2>
+        <p>The microphone stays open while Dictator runs, so Windows shows its microphone icon. This is only for speed: recording starts the moment you press the hotkey, so your first word isn't cut off.</p>
+        <p>While you are not holding the hotkey, Dictator keeps only the last 0.3 seconds of sound in memory and keeps replacing it. That sound is never saved to disk and is not turned into text unless you press the hotkey.</p>
+        <p>When you hold the hotkey, Dictator records, turns the speech into text with a speech model that runs on your PC, and types the text into the window you are using. The recording is then discarded. It is not saved.</p>
+        <p>To stop all listening, quit Dictator from its tray menu. You can also turn off microphone access for Dictator in Windows Settings &gt; Privacy &amp; security &gt; Microphone.</p>
+
+        <h2>The text you dictate</h2>
+        <p>Dictator types the text into the app you are using, the same way a keyboard would. That app handles it like anything else you type, and may save or sync it. Dictator itself doesn't save the text. The last result is shown in the tray icon's tooltip until the next one, and is gone when Dictator quits.</p>
+
+        <h2>The keyboard</h2>
+        <p>Dictator watches the keyboard only to notice its hotkey (Left Ctrl, Ctrl + Win or F11). If you press another key while you hold the hotkey, it treats that as a shortcut such as Ctrl+C and drops the recording. It does not record which keys you press or what you type.</p>
+
+        <h2>What is stored on your PC</h2>
+        <p>Only your hotkey choice, in a file named <code>settings.txt</code>. In the Microsoft Store version it is in the app's own folder in your Windows user profile, under <code>%LOCALAPPDATA%\Packages\datal3x.DictatorPrivateVoiceTyping_majs4wyhyb2qw</code>. In the GitHub version it is <code>%APPDATA%\Dictator\settings.txt</code>.</p>
+
+        <h2>Network use</h2>
+        <p>Dictator makes no network connections. The speech model comes with the app. Microsoft delivers Store updates.</p>
+        <p>The DATAL3x item in the tray menu opens <a href="https://datal3x.github.io">datal3x.github.io</a> in your web browser. That website uses Microsoft Clarity to measure visits and how people use the page. This privacy page doesn't use Clarity.</p>
+
+        <h2>Starting with Windows</h2>
+        <p>Dictator starts with Windows only if you turn on "Start with Windows" in its tray menu. To turn it off, clear the same item, or turn off Dictator in Windows Settings &gt; Apps &gt; Startup.</p>
+
+        <h2>Microsoft</h2>
+        <p>Microsoft may collect data when you download, install or use apps from the Microsoft Store, for example install counts and crash reports. The <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> covers that data, not this policy.</p>
+
+        <h2>Children</h2>
+        <p>Dictator does not collect information from anyone, including children. Nothing it hears or types leaves the PC where it runs.</p>
+
+        <h2>Changes</h2>
+        <p>If a future version changes what Dictator records or sends, this page will be updated before that version is released, and the date above will change.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about this policy: open an issue at <a href="https://github.com/datal3x/datal3x.github.io/issues">github.com/datal3x/datal3x.github.io/issues</a>.</p>
+
+        <footer>
+            <p><a href="../../">DATAL3x</a> &middot; &copy; 2026 DATAL3x</p>
+        </footer>
+    </main>
+</body>
+</html>
